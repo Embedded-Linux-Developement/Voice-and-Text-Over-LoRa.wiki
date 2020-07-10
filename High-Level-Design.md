@@ -35,6 +35,7 @@ Voice and Text Over LoRa (VaTOL) shall be spitted into following basic Functiona
 
 *  **Database**
       * User Profile Manager 
+      * User History Manager 
       * Database Manager
       * Database Config
 
