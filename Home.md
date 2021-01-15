@@ -4,4 +4,6 @@ Here our main objective is to develop a stack for LoRa which can make sure commu
 
  # Table of Content
 
+* [High Level Design](https://github.com/Embedded-Linux-Developement/Voice-and-Text-Over-LoRa/wiki/High-Level-Design)
+
 
