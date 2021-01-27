@@ -10,6 +10,6 @@
 # Asymmetric-key algorithm
 * known protocol of Asymmetric-key algorithm are
    - RSA Algorithm
-   - Zero-knowledge proof Algorithm
-   - Elliptic-curve cryptography
-   - Naccache–Stern cryptosystem
+   - Zero-knowledge proof Algorithm  => Reff:- https://en.wikipedia.org/wiki/Zero-knowledge_proof
+   - Elliptic-curve cryptography  ==> Reff:- https://en.wikipedia.org/wiki/Elliptic-curve_cryptography
+   - Naccache–Stern cryptosystem ==> Reff:- https://en.wikipedia.org/wiki/Naccache%E2%80%93Stern_cryptosystem
